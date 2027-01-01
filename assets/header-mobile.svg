@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t d">
+  <title id="t">Akhil Gangan</title>
+  <desc id="d">Full Stack Developer &amp; AI/ML Developer, beside a three-layer stack labelled Interface, Services and Data</desc>
+  <rect x="1" y="1" width="718" height="598" rx="20" fill="#0c0f0c" stroke="#363e33" stroke-width="2"/>
+  <g>
+    <path d="M80 472L260 548V564L80 488Z" fill="#141813"/>
+    <path d="M440 472L260 548V564L440 488Z" fill="#1b2019"/>
+    <path d="M260 396L440 472L260 548L80 472Z" fill="#262c24" stroke="#4a5445" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M80 392L260 468V484L80 408Z" fill="#1b2019"/>
+    <path d="M440 392L260 468V484L440 408Z" fill="#262c24"/>
+    <path d="M260 316L440 392L260 468L80 392Z" fill="#363e33" stroke="#5a6654" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M80 312L260 388V404L80 328Z" fill="#8fb322"/>
+    <path d="M440 312L260 388V404L440 328Z" fill="#a9d22e"/>
+    <path d="M260 236L440 312L260 388L80 312Z" fill="#c5f23a" stroke="#c5f23a" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <text x="44" y="124" font-size="98" font-weight="700" letter-spacing="-3" fill="#eceee6">Akhil Gangan</text>
+    <text x="48" y="186" font-size="32" font-weight="600" letter-spacing="0" fill="#c5f23a">Full Stack Developer &amp; AI/ML Developer</text>
+    <text x="464" y="332" font-size="34" fill="#eceee6">Interface</text>
+    <text x="464" y="412" font-size="34" fill="#a4ab9c">Services</text>
+    <text x="464" y="492" font-size="34" fill="#a4ab9c">Data</text>
+  </g>
+</svg>
