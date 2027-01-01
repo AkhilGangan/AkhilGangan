@@ -33,8 +33,8 @@ I work across Angular, React, Node.js, NestJS, and databases, contribute to reus
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=AkhilGangan&amp;include_all_commits=true&amp;hide=issues,contribs&amp;hide_rank=true&amp;hide_title=true&amp;show_icons=true&amp;disable_animations=true&amp;card_width=340&amp;line_height=30&amp;border_radius=6&amp;bg_color=0c0f0c&amp;icon_color=c5f23a&amp;text_color=a4ab9c&amp;border_color=363e33">
-    <img src="https://github-stats-extended.vercel.app/api?username=AkhilGangan&amp;include_all_commits=true&amp;hide=issues,contribs&amp;hide_rank=true&amp;hide_title=true&amp;show_icons=true&amp;disable_animations=true&amp;card_width=340&amp;line_height=30&amp;border_radius=6&amp;bg_color=faf9f5&amp;icon_color=3f6212&amp;text_color=4b5048&amp;border_color=dcd8cb" alt="GitHub stats: stars, commits and pull requests" width="340">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=AkhilGangan&amp;include_all_commits=true&amp;hide=issues%2Ccontribs&amp;hide_rank=true&amp;hide_title=true&amp;show_icons=true&amp;disable_animations=true&amp;card_width=340&amp;line_height=30&amp;border_radius=6&amp;bg_color=0c0f0c&amp;icon_color=c5f23a&amp;text_color=a4ab9c&amp;border_color=363e33">
+    <img src="https://github-stats-extended.vercel.app/api?username=AkhilGangan&amp;include_all_commits=true&amp;hide=issues%2Ccontribs&amp;hide_rank=true&amp;hide_title=true&amp;show_icons=true&amp;disable_animations=true&amp;card_width=340&amp;line_height=30&amp;border_radius=6&amp;bg_color=faf9f5&amp;icon_color=3f6212&amp;text_color=4b5048&amp;border_color=dcd8cb" alt="GitHub stats: stars, commits and pull requests" width="340">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AkhilGangan&amp;disable_animations=true&amp;hide_current_streak=true&amp;card_width=430&amp;card_height=170&amp;border_radius=8&amp;background=0c0f0c&amp;border=363e33&amp;stroke=363e33&amp;sideNums=eceee6&amp;sideLabels=a4ab9c&amp;dates=a4ab9c">
